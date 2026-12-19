@@ -1,10 +1,15 @@
 export 'ew_app_bar.dart';
+export 'ew_alert_dialog.dart';
+export 'ew_badge.dart';
 export 'ew_button.dart';
+export 'ew_chip.dart';
+export 'ew_dialog.dart';
 export 'ew_divider.dart';
 export 'ew_double_line_item.dart';
 export 'ew_dropdown.dart';
 export 'ew_empty_state_view.dart';
 export 'ew_error_view.dart';
+export 'ew_loader.dart';
 export 'ew_profile_image_circle.dart';
 export 'ew_single_line_item.dart';
 export 'ew_snackbar.dart';
