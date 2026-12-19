@@ -1,4 +1,4 @@
-import 'package:eagle_wind_starter/modules/tabs/tabs.dart';
+import 'package:eagle_wind_starter/modules/showcase/component_showcase.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:get_it/get_it.dart';
@@ -58,7 +58,7 @@ class RootState extends State<Root> with WidgetsBindingObserver {
               ),
               useMaterial3: false,
             ),
-            home: const Tabs(),
+            home: const ComponentShowcase(),
           );
         },
       ),

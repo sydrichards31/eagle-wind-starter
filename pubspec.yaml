@@ -38,6 +38,7 @@ dependencies:
   get_it: ^9.3.0
   uuid: ^4.7.0
   flutter_bloc: ^9.1.4
+  badges: ^4.0.1
 
 dev_dependencies:
   flutter_test:
